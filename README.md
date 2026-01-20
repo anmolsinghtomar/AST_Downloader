@@ -1,6 +1,3 @@
-<p align="center">
-  <img src="dist_electron/.icon-ico/icon.ico" width="128" alt="AST Downloader" />
-</p>
 
 # AST Downloader
 ### [🚀 Download Latest Version](https://github.com/anmolsinghtomar/AST_Downloader/releases)
